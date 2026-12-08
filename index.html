@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14213d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="לונדון 2026">
+<title>לונדון 2026</title>
+<meta name="claude:search" content="A Hebrew, mobile-first family trip schedule app for a December trip to London. Shows today and tomorrow with the next event highlighted, the full trip by day, step-by-step travel directions, ticket status, and a simple question box that answers from the schedule. Navy and red winter look with a ferris-wheel icon; works like a travel itinerary app.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">🎡</span><div><b>לונדון 2026</b><small id="clock">שעון לונדון</small></div></div>
+  <span id="net" class="net" hidden>אופליין</span>
+</header>
+<div id="banner" class="banner" hidden></div>
+<main id="app" aria-live="polite"><p class="loading">טוען את הלו״ז…</p></main>
+<nav class="tabs" role="tablist">
+  <button data-tab="today" class="on"><span>☀️</span>היום</button>
+  <button data-tab="trip"><span>🗓️</span>כל הטיול</button>
+  <button data-tab="nav"><span>🧭</span>ניווט וכרטיסים</button>
+  <button data-tab="ask"><span>💬</span>שאלו</button>
+</nav>
+<div id="sheet" class="sheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-body"><button class="x" data-close aria-label="סגירה">✕</button><div id="sheet-content"></div></div></div>
+<script src="app.js"></script>
+</body>
+</html>
