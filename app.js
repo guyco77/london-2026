@@ -177,13 +177,57 @@ function dayBlock(d, now, nextId, live) {
   ${d.alert ? `<div class="alert">⚠️ <span>${esc(d.alert)}</span></div>` : ''}
   <div class="list">${d.events.map(e => eventCard(e, d, now, nextId)).join('')}</div>`;
 }
+function isInstalled() { return matchMedia('(display-mode: standalone)').matches || navigator.standalone === true; }
+function phoneKind() {
+  const ua = navigator.userAgent;
+  const ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const inApp = /FBAN|FBAV|Instagram|Line\/|WhatsApp|wv\)|; wv/i.test(ua);
+  if (ios) return {os: 'ios', inApp: inApp || /CriOS|FxiOS|EdgiOS/i.test(ua) ? (/CriOS/i.test(ua) ? 'chrome' : inApp ? 'app' : 'other') : null};
+  if (/android/i.test(ua)) return {os: 'android', inApp: inApp ? 'app' : null, samsung: /SamsungBrowser/i.test(ua)};
+  return {os: 'desktop'};
+}
+const SHARE_SVG = '<svg width="20" height="22" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M10 15V2M5 7l5-5 5 5"/><path d="M4 11H2v11h16V11h-2"/></svg>';
+function installGuideHtml() {
+  const k = phoneKind();
+  const step = (n, html) => `<li><span class="n">${n}</span><div>${html}</div></li>`;
+  let body;
+  if (k.os === 'ios') {
+    body = (k.inApp === 'app' ? `<div class="alert">⚠️ פתחתם את הקישור מתוך אפליקציה (כמו וואטסאפ). קודם לחצו על ⋯ או על סמל המצפן ובחרו <b>„פתיחה ב־Safari״</b>.</div>` : '')
+      + `<ol class="steps big">${[
+        step(1, `לחצו על כפתור <b>השיתוף</b> ${SHARE_SVG} בתחתית המסך.<div class="tmx">לא רואים אותו? לחצו קודם על <b>⋯</b> (שלוש נקודות) ליד שורת הכתובת, ואז על „שיתוף״.</div>`),
+        step(2, `גללו מעט למטה ובחרו <b>„הוספה למסך הבית״</b> <span class="look">Add to Home Screen</span>`),
+        step(3, `ודאו ש„פתיחה כאפליקציית רשת״ מסומן (אם מופיע), ולחצו <b>„הוספה״</b> למעלה.`),
+        step(4, `זהו! מעכשיו פותחים את <b>לונדון 2026</b> 🎡 ממסך הבית.`)].join('')}</ol>`;
+  } else if (k.os === 'android') {
+    body = (k.inApp ? `<div class="alert">⚠️ פתחתם את הקישור מתוך אפליקציה. לחצו על ⋮ למעלה ובחרו <b>„פתיחה ב־Chrome״</b>.</div>` : '')
+      + (deferredPrompt ? `<p><button class="btn red" data-install style="font-size:17px;padding:12px 18px">📲 התקנה בלחיצה אחת</button></p><p class="note">או ידנית:</p>` : '')
+      + `<ol class="steps big">${(k.samsung ? [
+        step(1, `לחצו על תפריט <b>≡</b> בתחתית המסך.`),
+        step(2, `בחרו <b>„הוספת דף אל״</b> ← <b>„מסך הבית״</b>.`),
+        step(3, `לחצו <b>„הוספה״</b>.`)] : [
+        step(1, `לחצו על <b>⋮</b> (שלוש נקודות) בפינה העליונה של Chrome.`),
+        step(2, `בחרו <b>„התקנת אפליקציה״</b> או <b>„הוספה למסך הבית״</b> <span class="look">Install app / Add to Home screen</span>`),
+        step(3, `לחצו <b>„התקנה״</b> (או „הוספה״) לאישור.`)]).concat(step(k.samsung ? 4 : 4, `זהו! מעכשיו פותחים את <b>לונדון 2026</b> 🎡 ממסך הבית.`)).join('')}</ol>`;
+  } else {
+    body = `<p>את האפליקציה מתקינים בטלפון: פתחו את הקישור באייפון (Safari) או באנדרואיד (Chrome) ותופיע הדרכה.</p>`;
+  }
+  return `<div class="guide"><div class="gicon"><img src="icons/icon-192.png" alt="" width="64" height="64"></div>
+    <h2 style="text-align:center;margin-top:8px">שמים את לונדון 2026 במסך הבית</h2>
+    <p style="text-align:center;margin-top:0">${k.os === 'ios' ? '📱 הדרכה לאייפון' : k.os === 'android' ? '📱 הדרכה לאנדרואיד' : ''} · כך הלו״ז זמין בלחיצה אחת, גם בלי אינטרנט.</p>
+    ${body}
+    <div class="maps" style="justify-content:center;margin-top:14px"><button class="btn ghost" data-close data-guidelater>אחר כך</button></div></div>`;
+}
+function maybeShowGuide() {
+  if (isInstalled() || phoneKind().os === 'desktop') return;
+  const last = store.get('guideShown', 0);
+  if (Date.now() - last < 20 * 3600e3) return;
+  store.set('guideShown', Date.now());
+  openSheet(installGuideHtml());
+}
 function installHint() {
-  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) return '';
-  if (store.get('hideInstall', false)) return '';
-  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  return `<div class="install"><b>📲 להתקנה על הטלפון</b><br>${ios ? 'ב־Safari: כפתור השיתוף ⬆️ ← „הוספה למסך הבית״.' : 'ב־Chrome: תפריט ⋮ ← „התקנת אפליקציה״ או „הוספה למסך הבית״.'}
-  ${deferredPrompt ? '<div style="margin-top:8px"><button class="btn" data-install>התקנה עכשיו</button></div>' : ''}
-  <div style="margin-top:6px"><button class="toggle" data-hideinstall>הסתר</button></div></div>`;
+  if (isInstalled() || store.get('hideInstall', false)) return '';
+  return `<div class="install"><b>📲 עוד לא במסך הבית?</b> <span class="note">כך האפליקציה נפתחת מהר ועובדת בלי אינטרנט.</span>
+  <div class="maps"><button class="btn" data-guide>איך מתקינים</button><button class="toggle" data-hideinstall>הסתר</button></div></div>`;
 }
 
 function renderTrip() {
@@ -338,7 +382,8 @@ function render() {
   if (state.tab === 'today' && londonNow().date >= DATA.days[0].date) { const n = $('.ev.next'); if (n && !state.scrolled) { state.scrolled = true; setTimeout(() => n.scrollIntoView({block: 'center', behavior: 'smooth'}), 200); } }
 }
 let deferredPrompt = null;
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; if (DATA) render(); });
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; if (DATA) render(); if (!$('#sheet').hidden && $('.guide')) $('#sheet-content').innerHTML = installGuideHtml(); });
+window.addEventListener('appinstalled', () => { deferredPrompt = null; closeSheet(); });
 
 document.addEventListener('click', async e => {
   const t = e.target.closest('button, [data-tfl]'); if (!t) { if (e.target.closest('[data-close]')) closeSheet(); return; }
@@ -349,8 +394,9 @@ document.addEventListener('click', async e => {
   if (t.dataset.route) return openSheet(routeHtml(t.dataset.route));
   if (t.dataset.q) return ask(t.dataset.q);
   if (t.dataset.skip) { const s = store.get('skip', {}); s[t.dataset.skip] ? delete s[t.dataset.skip] : s[t.dataset.skip] = 1; store.set('skip', s); return render(); }
+  if (t.dataset.guide !== undefined) return openSheet(installGuideHtml());
   if (t.dataset.hideinstall !== undefined) { store.set('hideInstall', true); return render(); }
-  if (t.dataset.install !== undefined && deferredPrompt) { deferredPrompt.prompt(); deferredPrompt = null; return; }
+  if (t.dataset.install !== undefined && deferredPrompt) { deferredPrompt.prompt(); deferredPrompt.userChoice.finally(() => { deferredPrompt = null; closeSheet(); render(); }); return; }
   if (t.dataset.tfl !== undefined && TFLC) return openSheet(`<h3>🚇 מצב הקווים</h3>${TFLC.bad.length ? TFLC.bad.map(l => `<div class="card"><b>${esc(l.name)}</b> · ${esc(l.s)}<div class="nt">${esc(l.reason)}</div></div>`).join('') : '<p>כל הקווים תקינים.</p>'}<p class="note">מקור: TfL. נבדק ${fmtAgo(TFLC.at)} (${hhmm(TFLC.at)}).</p><a class="btn" target="_blank" rel="noopener" href="https://tfl.gov.uk/tube-dlr-overground/status/">TfL Status</a>`);
 });
 document.addEventListener('submit', e => { if (e.target.id === 'askf') { e.preventDefault(); ask($('#askq').value); } });
@@ -382,5 +428,16 @@ function staleCheck() {
     if (DATA.version !== old) { const b = $('#banner'); b.hidden = false; b.innerHTML = `<span>🔄 הלו״ז עודכן: ${esc(DATA.updatedNote || '')}</span><button onclick="this.parentElement.hidden=true">סגירה</button>`; }
     render(); refreshLive();
   });
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  maybeShowGuide();
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').then(reg => {
+      const check = () => reg.update().catch(() => {});
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+      setInterval(check, 30 * 60e3);
+    }).catch(() => {});
+    // a new app version took over: reload once so everyone runs the latest code
+    let reloaded = false; const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && hadController) { reloaded = true; location.reload(); } });
+  }
+  setInterval(async () => { if (document.visibilityState !== 'visible' || !navigator.onLine) return; const old = DATA.version; await loadData(); if (DATA.version !== old) { render(); const b = $('#banner'); b.hidden = false; b.innerHTML = `<span>🔄 הלו״ז עודכן: ${esc(DATA.updatedNote || '')}</span><button onclick="this.parentElement.hidden=true">סגירה</button>`; } }, 15 * 60e3);
 })();

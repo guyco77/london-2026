@@ -93,3 +93,5 @@ h2{font-size:20px;margin:18px 4px 10px}h3{font-size:16px;margin:14px 4px 8px}
 .install{background:#fff;border:2px dashed var(--navy2);border-radius:var(--r);padding:12px 14px;margin-top:14px;font-size:14.5px}
 .toggle{border:1px solid var(--line);background:#fff;border-radius:99px;padding:3px 10px;font-size:12.5px;color:var(--muted)}
 [hidden]{display:none!important}
+.guide .gicon{text-align:center;margin-top:4px}.guide .gicon img{border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.steps.big li{font-size:16.5px}.steps.big .n{background:var(--red);font-weight:800}
