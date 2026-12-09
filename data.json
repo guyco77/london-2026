@@ -1,211 +1,985 @@
 {
-  "version": "2026-12-08-2",
-  "updated": "2026-12-08T10:30:00Z",
-  "updatedNote": "לו״ז ראשוני לפי מסמך הטיול מ־8.12.2026",
-  "hotel": {"name": "STAY Camden", "address": "1 Water Lane, Camden, London", "q": "STAY Camden, 1 Water Lane, London NW1"},
-  "days": [
-    {"date": "2026-12-10", "label": "יום הגעה", "emoji": "✈️", "summary": "נוחתים, משאירים מזוודות, מצטיידים בבגדים חמים.",
-     "events": [
-      {"id": "d1-flight", "time": "10:05", "title": "נחיתה בהית׳רו — טיסת BA405 מתל אביב", "status": "booked", "notes": "המראה 06:20 (נראה שזו שעת ישראל), נחיתה בהית׳רו 10:05 שעון לונדון."},
-      {"id": "d1-hotel", "time": "12:00", "end": "13:00", "approx": true, "title": "הגעה ל־STAY Camden והשארת מזוודות", "status": "planned", "notes": "הלינה הוזמנה ✅. צ׳ק־אין רשמי מ־15:00, לא להניח כניסה מוקדמת לחדר.", "route": "heathrow-hotel", "place": "STAY Camden, 1 Water Lane, London NW1"},
-      {"id": "d1-uniqlo", "time": "13:30", "end": "15:30", "title": "UNIQLO Oxford Street — בגדים חמים / HEATTECH", "status": "planned", "notes": "קנייה מוקדמת כדי להצטייד לחורף.", "route": "hotel-uniqlo", "place": "UNIQLO 311 Oxford Street London"},
-      {"id": "d1-tasks", "timeText": "אחר הצהריים", "title": "Oyster לבנות וקניות בסופר ליד המלון", "status": "task", "notes": "ילדים עד 10 נוסעים בחינם עם מבוגר משלם. ילדים 11–15: Young Visitor Discount על Oyster לפי תנאי TfL. למבוגרים Contactless נפרד לכל אחד.", "link": "https://tfl.gov.uk/travel-information/visiting-london/visitor-oyster-card"},
-      {"id": "d1-evening", "timeText": "ערב", "title": "אורות Regent Street או Camden Market", "status": "optional", "notes": "רק אם נשאר כוח אחרי הטיסה."}
-    ]},
-    {"date": "2026-12-11", "label": "שעווה, אורות ושווקים", "emoji": "🎄",
-     "summary": "מדאם טוסו בבוקר, אחר כך מרכז העיר בקצב חופשי.",
-     "events": [
-      {"id": "d2-tussauds", "time": "11:00", "end": "13:00", "endApprox": true, "title": "Madame Tussauds London", "status": "booked", "notes": "כניסה ל־5 בשעה 11:00 (מאושרת). הסיום ב־13:00 הוא הערכה. Marylebone Road.", "route": "hotel-tussauds", "place": "Madame Tussauds London, Marylebone Road", "ticket": true},
-      {"id": "d2-walk", "time": "13:00", "end": "13:30", "title": "מעבר לכיוון Carnaby Street", "status": "planned", "notes": "ברגל כ־25–30 דקות, או תחבורה ציבורית.", "route": "tussauds-carnaby", "place": "Carnaby Street London"},
-      {"id": "d2-lunch", "time": "13:30", "end": "14:15", "title": "ארוחת צהריים באזור Carnaby / Kingly Court", "status": "planned", "notes": "Kingly Court הוא מתחם מסעדות עצמאיות, לא בהכרח פוד־קורט עם ישיבה משותפת.", "place": "Kingly Court London"},
-      {"id": "d2-carnaby", "time": "14:15", "end": "15:00", "title": "Carnaby Street — חנויות ואורות כריסמס", "status": "optional", "notes": "לא דורש כרטיס.", "place": "Carnaby Street London"},
-      {"id": "d2-outernet", "time": "15:15", "end": "15:45", "title": "Outernet — מיצגי מסכי ענק", "status": "optional", "notes": "כניסה רגילה חינמית, אין צורך בשריון.", "place": "Outernet London, Denmark Street", "link": "https://www.outernet.com/"},
-      {"id": "d2-covent", "time": "16:15", "end": "17:15", "title": "Covent Garden Market", "status": "optional", "notes": "כ־15–20 דקות הליכה מ־Outernet. הועבר לכאן כדי לא להעמיס על יום מלך האריות.", "place": "Covent Garden Market London"}
-    ]},
-    {"date": "2026-12-12", "label": "שורדיץ׳ המתוקה", "emoji": "🍩",
-     "summary": "סיור אוכל ארוך של 4 שעות, ואז מנוחה.",
-     "events": [
-      {"id": "d3-tour", "time": "11:00", "end": "15:00", "title": "Shoreditch SweetArt עם London Lady", "status": "booked", "notes": "סיור רגלי ואוכל של כ־4 שעות. נקודת מפגש: Grind Old Street, 213 Old Street.", "route": "hotel-oldstreet", "place": "Grind Old Street, 213 Old Street, London", "ticket": true},
-      {"id": "d3-brick", "timeText": "אחרי 15:00", "title": "Brick Lane / Spitalfields Market", "status": "optional", "notes": "לא להוסיף אטרקציה ארוכה. לתת לבנות לנוח.", "place": "Old Spitalfields Market London"}
-    ]},
-    {"date": "2026-12-13", "label": "Absurd City ומלך האריות", "emoji": "🦁",
-     "summary": "יום צפוף: שני דברים מוזמנים. לשמור על הזמנים.",
-     "alert": "מלך האריות ב־14:30 הוא זמן קשיח. לצאת מ־Absurd City עד 12:45.",
-     "events": [
-      {"id": "d4-leave", "time": "09:00", "title": "יציאה מהמלון ל־Westfield London", "status": "planned", "notes": "שעה מוצעת. לבדוק מסלול ביום עצמו.", "route": "hotel-westfield", "place": "Westfield London, Ariel Way"},
-      {"id": "d4-absurd", "time": "10:00", "end": "12:45", "title": "Absurd City — Wake The Tiger, Westfield London", "status": "booked", "notes": "הוזמן ל־10:00. יציאה ב־12:45 היא יעד כדי להספיק להצגה, לא חלק מהכרטיס.", "place": "Westfield London, Ariel Way", "link": "https://london.wakethetiger.com/", "ticket": true},
-      {"id": "d4-transfer", "time": "12:45", "end": "13:35", "approx": true, "title": "מעבר ל־Lyceum Theatre", "status": "planned", "notes": "כ־35–50 דקות בפועל. לבדוק ביום הביקור.", "route": "westfield-lyceum", "place": "Lyceum Theatre, 21 Wellington Street, London"},
-      {"id": "d4-lunch", "time": "13:35", "end": "14:00", "title": "ארוחת צהריים מהירה ליד התיאטרון", "status": "planned", "notes": "עדיף נשנוש או Takeaway. להיות בתיאטרון עד ~14:00."},
-      {"id": "d4-lionking", "time": "14:30", "title": "מלך האריות — Lyceum Theatre", "status": "booked", "notes": "חמישה מקומות. 21 Wellington Street. להגיע מוקדם.", "place": "Lyceum Theatre, 21 Wellington Street, London", "ticket": true},
-      {"id": "d4-chinatown", "time": "17:30", "approx": true, "title": "Chinatown וארוחת ערב", "status": "planned", "notes": "כ־10 דקות הליכה מהתיאטרון. לא להוסיף Covent Garden היום.", "route": "lyceum-chinatown", "place": "Chinatown London"}
-    ]},
-    {"date": "2026-12-14", "label": "הארי פוטר", "emoji": "⚡",
-     "summary": "יציאה מוקדמת לאולפני וורנר ברדרס.",
-     "alert": "יוצאים ב־07:00. ברכבת מ־Euston לוקחים רכבת מהירה (London Northwestern), לא את ה־Overground.",
-     "events": [
-      {"id": "d5-leave", "time": "07:00", "approx": true, "title": "יציאה מהמלון להארי פוטר", "status": "planned", "notes": "Camden Town → Northern line ל־Euston → רכבת מהירה ל־Watford Junction → שאטל.", "route": "hotel-wb"},
-      {"id": "d5-shuttle", "time": "08:15", "approx": true, "title": "שאטל מ־Watford Junction לאולפנים", "status": "planned", "notes": "כלול בכרטיסים, לא דורש הזמנה. כ־15 דקות. לבדוק יציאות מדויקות.", "route": "hotel-wb", "place": "Watford Junction station"},
-      {"id": "d5-wb", "time": "09:00", "title": "Warner Bros. Studio Tour — The Making of Harry Potter", "status": "booked", "notes": "חמישה כרטיסים, בלי הסעה בתשלום. להגיע לא יותר מ־20 דקות לפני (בערך 08:40). PDF באימייל.", "place": "Warner Bros. Studio Tour London, Leavesden", "link": "https://www.wbstudiotour.co.uk/plan-your-visit/getting-here/", "ticket": true},
-      {"id": "d5-back", "time": "14:00", "end": "16:30", "approx": true, "title": "סיום ביקור וחזרה בקצב משפחתי", "status": "planned", "notes": "שאטל ל־Watford Junction → רכבת מהירה ל־Euston → Northern line ל־Camden.", "route": "wb-hotel"}
-    ]},
-    {"date": "2026-12-15", "label": "Winter Wonderland", "emoji": "🎡",
-     "summary": "בוקר רגוע, ערב בפארק השעשועים.",
-     "events": [
-      {"id": "d6-rest", "timeText": "בוקר–צהריים", "title": "בוקר רגוע ומנוחה", "status": "planned", "notes": "לא להעמיס לפני פארק השעשועים."},
-      {"id": "d6-ww", "time": "16:00", "end": "17:00", "title": "Winter Wonderland — חלון כניסה לחמישה", "status": "booked", "notes": "חלון הכניסה קבוע. אחרי שנכנסים אפשר להישאר לפי שעות הפעילות.", "route": "hotel-ww", "place": "Hyde Park Winter Wonderland", "link": "https://hydeparkwinterwonderland.com/", "ticket": true},
-      {"id": "d6-rides", "timeText": "במהלך הערב", "title": "Five Peaks ×3 + Aeronaut Fast Track ×1", "status": "booked", "notes": "המתקנים בחבילה: Aeronaut, Airborne, Blizzard, Munich Looping, The Hangover.", "ticket": true},
-      {"id": "d6-slide", "time": "18:00", "end": "19:00", "title": "Real Ice Slide — לכל החמישה", "status": "booked", "notes": "חמישה כרטיסים באותו חלון. ילדים עד 12 עם ליווי מבוגר.", "ticket": true},
-      {"id": "d6-more", "time": "19:00", "end": "20:30", "approx": true, "title": "עוד מתקנים, אוכל ושיטוט", "status": "planned", "notes": "החלקה על הקרח לא הוזמנה."}
-    ]},
-    {"date": "2026-12-16", "label": "דינוזאורים ו־Sky Garden", "emoji": "🦕",
-     "summary": "מוזיאון הטבע בבוקר, תצפית מעל העיר אחר הצהריים.",
-     "alert": "מוזיאון הטבע עוד לא שוריין. צריך לשריין 5 כרטיסים חינמיים ל־10:00.",
-     "events": [
-      {"id": "d7-leave", "time": "09:00", "approx": true, "title": "יציאה מהמלון למוזיאון הטבע", "status": "planned", "notes": "נסיעה ל־South Kensington.", "route": "hotel-nhm", "place": "Natural History Museum, Cromwell Road, London"},
-      {"id": "d7-nhm", "time": "10:00", "end": "12:30", "title": "Natural History Museum — דינוזאורים והלווייתן", "status": "tobook", "notes": "צריך לשריין 5 כרטיסים חינמיים ל־16.12 ב־10:00.", "place": "Natural History Museum, Cromwell Road, London", "link": "https://www.nhm.ac.uk/visit.html"},
-      {"id": "d7-lunch", "time": "12:30", "end": "14:45", "title": "ארוחת צהריים ומעבר לסיטי", "status": "planned", "notes": "המוזיאון ו־Sky Garden רחוקים. להשאיר זמן לנסיעה.", "route": "nhm-sky", "place": "Sky Garden, 20 Fenchurch Street, London"},
-      {"id": "d7-sky", "time": "15:00", "end": "16:00", "title": "Sky Garden", "status": "booked", "notes": "חמישה כרטיסים. להגיע בערך ב־14:45. 20 Fenchurch Street.", "place": "Sky Garden, 20 Fenchurch Street, London", "ticket": true},
-      {"id": "d7-evening", "timeText": "16:30 ואילך", "title": "Tower Bridge מואר או Puttshack Bank", "status": "optional", "notes": "לבחור אחד מהשניים.", "place": "Tower Bridge London", "link": "https://www.puttshack.com/uk/locations/bank/"}
-    ]},
-    {"date": "2026-12-17", "label": "ביג בן ו־London Eye", "emoji": "🎡",
-     "summary": "יום ליד התמזה, בלי רכבת תחתית.",
-     "alert": "שביתת Underground. נוסעים באוטובוס 24 ומקצים 55–80 דקות מדלת לדלת.",
-     "events": [
-      {"id": "d8-bus", "time": "09:15", "approx": true, "title": "אוטובוס 24 ל־Westminster", "status": "planned", "notes": "שביתה: להשאיר 55–80 דקות כולל המתנה ועומס.", "route": "hotel-westminster", "place": "Parliament Square London"},
-      {"id": "d8-bigben", "time": "10:30", "end": "11:30", "title": "Big Ben, הפרלמנט ו־Westminster Bridge", "status": "planned", "notes": "הליכה וצילומים, בלי כרטיס.", "place": "Big Ben London"},
-      {"id": "d8-eye", "time": "12:00", "title": "London Eye — חמישה כרטיסים", "status": "tobook", "notes": "12:00 היא יעד לשריון, עוד לא הוזמן. 7–10 דקות הליכה מביג בן.", "route": "westminster-eye", "place": "London Eye", "link": "https://www.londoneye.com/tickets-and-prices/"},
-      {"id": "d8-southbank", "time": "13:00", "end": "15:00", "title": "South Bank, ארוחת צהריים וטיול לצד התמזה", "status": "planned", "notes": "הכול באותו אזור, בלי Tube.", "place": "South Bank London"},
-      {"id": "d8-back", "timeText": "אחר הצהריים", "title": "חזרה ל־STAY Camden", "status": "planned", "notes": "אוטובוס 24 או מונית. לא לסמוך על ה־Underground בזמן שביתה.", "route": "westminster-hotel"}
-    ]},
-    {"date": "2026-12-18", "label": "קמדן וטיסה הביתה", "emoji": "🧳",
-     "summary": "בוקר קליל ליד המלון, מונית לשדה, טיסת ערב.",
-     "alert": "שביתת Underground. המונית לשדה היא הפתרון שנבחר. לבדוק שהמונית הוזמנה.",
-     "events": [
-      {"id": "d9-camden", "time": "10:00", "end": "13:00", "title": "Camden Market וקניות אחרונות", "status": "planned", "notes": "יום קליל ליד המלון.", "place": "Camden Market London"},
-      {"id": "d9-taxi", "timeText": "אחר הצהריים", "title": "איסוף מזוודות ומונית להית׳רו", "status": "planned", "notes": "המונית היא הפתרון שנבחר, לא לשנות לפי מצב השביתה. לא ידוע אם המונית כבר הוזמנה.", "place": "Heathrow Airport"},
-      {"id": "d9-flight", "time": "20:30", "title": "טיסת BA404 מהית׳רו לישראל", "status": "booked", "notes": "להשאיר מרווח הגעה מספיק לשדה.", "ticket": true}
-    ]},
-    {"date": "2026-12-19", "label": "בבית", "emoji": "🏠", "summary": "נחיתה בנתב״ג.",
-     "events": [
-      {"id": "d10-land", "time": "03:25", "title": "נחיתה בנתב״ג", "status": "booked", "notes": "שעון ישראל. אין פעילויות בלונדון ביום הזה.", "tz": "IL"}
-    ]}
-  ],
-  "routes": {
-    "heathrow-hotel": {"title": "הית׳רו → STAY Camden", "from": "Heathrow Airport", "to": "STAY Camden, 1 Water Lane, London NW1", "verified": false, "steps": [
-      {"mode": "tube", "text": "בהית׳רו עוקבים אחרי השילוט ל־Underground ועולים על ה־Piccadilly line לכיוון מרכז העיר (Cockfosters).", "time": "כ־50 דק׳"},
-      {"mode": "tube", "text": "יורדים ב־King's Cross St. Pancras ועוברים ל־Northern line לכיוון צפון (High Barnet / Edgware).", "look": "שלט Northern line, Northbound"},
-      {"mode": "tube", "text": "יורדים ב־Camden Town (2 תחנות).", "time": "כ־5 דק׳"},
-      {"mode": "walk", "text": "הולכים למלון ב־1 Water Lane.", "time": "5–10 דק׳"},
-      {"mode": "taxi", "text": "חלופה עם מזוודות: מונית או Uber ישירות למלון. לבדוק מחיר לפני."}
-    ]},
-    "hotel-uniqlo": {"title": "המלון → UNIQLO Oxford Street", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "UNIQLO 311 Oxford Street London", "steps": [
-      {"mode": "walk", "text": "הולכים ל־Camden Town station.", "time": "5–10 דק׳"},
-      {"mode": "tube", "text": "Northern line דרומה, ענף Charing Cross (לכיוון Kennington / Battersea). יורדים ב־Tottenham Court Road.", "look": "Southbound via Charing Cross", "time": "כ־8 דק׳"},
-      {"mode": "walk", "text": "יוצאים ל־Oxford Street והולכים מערבה עד UNIQLO.", "time": "כ־10 דק׳"}
-    ]},
-    "hotel-tussauds": {"title": "המלון → Madame Tussauds", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Madame Tussauds London, Marylebone Road", "steps": [
-      {"mode": "info", "text": "הכניסה ב־11:00. כדאי לצאת עד 10:15."},
-      {"mode": "walk", "text": "אפשרות א׳: הליכה של כ־35 דקות דרך Regent's Park. נעים אם לא קר מדי.", "time": "כ־35 דק׳"},
-      {"mode": "taxi", "text": "אפשרות ב׳: מונית/Uber, כ־10–15 דקות בתנועה רגילה."},
-      {"mode": "bus", "text": "אפשרות ג׳: לפתוח את המסלול ב־Google Maps ולבחור אוטובוס או Tube. התחנה הקרובה למוזיאון היא Baker Street."}
-    ]},
-    "tussauds-carnaby": {"title": "Madame Tussauds → Carnaby Street", "from": "Madame Tussauds London, Marylebone Road", "to": "Carnaby Street London", "steps": [
-      {"mode": "walk", "text": "הולכים דרומה לאורך Baker Street, ממשיכים ל־Oxford Street ומשם ל־Regent Street ו־Carnaby.", "time": "25–30 דק׳"},
-      {"mode": "tube", "text": "חלופה: Bakerloo line מ־Baker Street ל־Oxford Circus (2 תחנות) והליכה של 5 דקות.", "look": "Bakerloo, Southbound"}
-    ]},
-    "hotel-oldstreet": {"title": "המלון → Grind Old Street (נקודת מפגש)", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Grind Old Street, 213 Old Street, London", "steps": [
-      {"mode": "info", "text": "המפגש ב־11:00. לצאת בערך ב־10:15."},
-      {"mode": "walk", "text": "הולכים ל־Camden Town station.", "time": "5–10 דק׳"},
-      {"mode": "tube", "text": "Northern line דרומה, ענף Bank (לכיוון Morden via Bank). יורדים ב־Old Street.", "look": "Southbound via Bank", "time": "כ־12 דק׳"},
-      {"mode": "walk", "text": "יוצאים מהתחנה ל־Grind, 213 Old Street.", "time": "2–3 דק׳"}
-    ]},
-    "hotel-westfield": {"title": "המלון → Westfield London (Absurd City)", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Westfield London, Ariel Way", "steps": [
-      {"mode": "walk", "text": "הולכים ל־Camden Town station.", "time": "5–10 דק׳"},
-      {"mode": "tube", "text": "Northern line דרומה, ענף Charing Cross. יורדים ב־Tottenham Court Road.", "look": "Southbound via Charing Cross", "time": "כ־8 דק׳"},
-      {"mode": "tube", "text": "עוברים ל־Central line מערבה (Westbound). יורדים ב־Shepherd's Bush או White City.", "look": "Central line, Westbound", "time": "כ־15 דק׳"},
-      {"mode": "walk", "text": "הולכים ל־Westfield ומחפשים את Wake The Tiger / Absurd City.", "time": "5–10 דק׳"}
-    ]},
-    "westfield-lyceum": {"title": "Absurd City → Lyceum Theatre", "from": "Westfield London, Ariel Way", "to": "Lyceum Theatre, 21 Wellington Street, London", "steps": [
-      {"mode": "info", "text": "יוצאים מ־Absurd City עד 12:45. ההצגה ב־14:30 וזה זמן קשיח."},
-      {"mode": "walk", "text": "הולכים לתחנת White City.", "time": "כ־5–10 דק׳"},
-      {"mode": "tube", "text": "Central line מזרחה (Eastbound). יורדים ב־Holborn.", "look": "Central line, Eastbound", "time": "כ־20 דק׳"},
-      {"mode": "walk", "text": "הולכים דרומה דרך Kingsway / Drury Lane ל־21 Wellington Street.", "time": "כ־10 דק׳"},
-      {"mode": "info", "text": "סה״כ 35–50 דקות בפועל. לבדוק ביום עצמו."}
-    ]},
-    "lyceum-chinatown": {"title": "Lyceum → Chinatown", "from": "Lyceum Theatre, 21 Wellington Street, London", "to": "Chinatown London", "steps": [
-      {"mode": "walk", "text": "הולכים מערבה דרך Covent Garden ל־Gerrard Street.", "time": "כ־10–12 דק׳"}
-    ]},
-    "hotel-wb": {"title": "המלון → אולפני הארי פוטר", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Warner Bros. Studio Tour London, Leavesden", "verified": true, "steps": [
-      {"mode": "walk", "text": "יוצאים בערך ב־07:00 והולכים ל־Camden Town Underground.", "time": "5–10 דק׳"},
-      {"mode": "tube", "text": "Northern line ל־London Euston.", "time": "כמה דקות"},
-      {"mode": "train", "text": "ב־Euston מחפשים רכבת מהירה של London Northwestern Railway ל־Watford Junction. לא להתבלבל עם London Overground (Lioness line) שעוצרת בהרבה תחנות ולוקחת 45–50 דקות.", "look": "London Northwestern Railway → Watford Junction", "time": "15–25 דק׳"},
-      {"mode": "shuttle", "text": "ב־Watford Junction יוצאים לפי Way Out ומחפשים את השאטל הממותג Warner Bros. Studio Tour מחוץ לתחנה. לבדוק שילוט, מספר העמדה יכול להשתנות.", "look": "שאטל Warner Bros. Studio Tour", "time": "כ־15 דק׳"},
-      {"mode": "info", "text": "השאטל כלול בכרטיסים. בעבר צוין שאטל ראשון סביב 08:15. לבדוק סמוך לביקור."},
-      {"mode": "info", "text": "הכניסה ב־09:00. להגיע לאזור הכניסה סביב 08:40, לא יותר מ־20 דקות לפני."},
-      {"mode": "ticket", "text": "להחזיק את PDF הכרטיסים בטלפון גם בלי אינטרנט. אין צורך להדפיס."}
-    ]},
-    "wb-hotel": {"title": "אולפני הארי פוטר → המלון", "from": "Warner Bros. Studio Tour London, Leavesden", "to": "STAY Camden, 1 Water Lane, London NW1", "steps": [
-      {"mode": "shuttle", "text": "שאטל Warner Bros. מהאולפנים ל־Watford Junction.", "time": "כ־15 דק׳"},
-      {"mode": "train", "text": "רכבת מהירה (London Northwestern Railway) ל־London Euston.", "look": "London Euston, Fast", "time": "15–25 דק׳"},
-      {"mode": "tube", "text": "Northern line צפונה ל־Camden Town.", "look": "Northbound", "time": "כמה דקות"},
-      {"mode": "walk", "text": "הליכה למלון.", "time": "5–10 דק׳"}
-    ]},
-    "hotel-ww": {"title": "המלון → Winter Wonderland", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Hyde Park Winter Wonderland", "steps": [
-      {"mode": "info", "text": "חלון הכניסה 16:00–17:00. לצאת בערך ב־15:15."},
-      {"mode": "walk", "text": "הולכים ל־Camden Town station.", "time": "5–10 דק׳"},
-      {"mode": "tube", "text": "Northern line דרומה, ענף Charing Cross. יורדים ב־Leicester Square.", "look": "Southbound via Charing Cross", "time": "כ־10 דק׳"},
-      {"mode": "tube", "text": "Piccadilly line מערבה (Westbound). יורדים ב־Hyde Park Corner.", "look": "Piccadilly, Westbound", "time": "כ־6 דק׳"},
-      {"mode": "walk", "text": "נכנסים להייד פארק ועוקבים אחרי השילוט ל־Winter Wonderland.", "time": "כ־5 דק׳"}
-    ]},
-    "hotel-nhm": {"title": "המלון → מוזיאון הטבע", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Natural History Museum, Cromwell Road, London", "steps": [
-      {"mode": "walk", "text": "הולכים ל־Camden Town station.", "time": "5–10 דק׳"},
-      {"mode": "tube", "text": "Northern line דרומה, ענף Charing Cross. יורדים ב־Leicester Square.", "look": "Southbound via Charing Cross", "time": "כ־10 דק׳"},
-      {"mode": "tube", "text": "Piccadilly line מערבה. יורדים ב־South Kensington.", "look": "Piccadilly, Westbound", "time": "כ־10 דק׳"},
-      {"mode": "walk", "text": "מנהרת ההולכי רגל מהתחנה מובילה ישר למוזיאון (שלט Museums).", "look": "Museums subway", "time": "כ־5 דק׳"}
-    ]},
-    "nhm-sky": {"title": "מוזיאון הטבע → Sky Garden", "from": "Natural History Museum, Cromwell Road, London", "to": "Sky Garden, 20 Fenchurch Street, London", "steps": [
-      {"mode": "info", "text": "Sky Garden ב־15:00. להגיע בערך ב־14:45."},
-      {"mode": "tube", "text": "מ־South Kensington לוקחים District line מזרחה (Eastbound). יורדים ב־Monument.", "look": "District line, Eastbound", "time": "כ־20 דק׳"},
-      {"mode": "walk", "text": "הולכים ל־20 Fenchurch Street (הבניין שנקרא Walkie-Talkie).", "time": "כ־5 דק׳"}
-    ]},
-    "hotel-westminster": {"title": "המלון → Westminster באוטובוס 24", "from": "STAY Camden, 1 Water Lane, London NW1", "to": "Parliament Square London", "verified": true, "steps": [
-      {"mode": "info", "text": "יוצאים סביב 09:15."},
-      {"mode": "walk", "text": "הולכים לתחנת Hawley Road של אוטובוס 24, לכיוון Pimlico / Westminster. לבדוק סימון תחנה וכיוון.", "look": "24 → Pimlico", "time": "5–7 דק׳"},
-      {"mode": "bus", "text": "יורדים ב־Westminster Station / Parliament Square. בדרך כלל 30–35 דקות, ביום שביתה 45–60 דקות.", "time": "30–60 דק׳"},
-      {"mode": "walk", "text": "Big Ben והפרלמנט ממש ליד התחנה."}
-    ]},
-    "westminster-eye": {"title": "Big Ben → London Eye", "from": "Big Ben London", "to": "London Eye", "steps": [
-      {"mode": "walk", "text": "חוצים את Westminster Bridge ברגל ופונים שמאלה לאורך הנהר.", "time": "7–10 דק׳"}
-    ]},
-    "westminster-hotel": {"title": "South Bank → המלון", "from": "London Eye", "to": "STAY Camden, 1 Water Lane, London NW1", "steps": [
-      {"mode": "bus", "text": "חוזרים ל־Westminster ועולים על אוטובוס 24 לכיוון Hampstead Heath. יורדים בקמדן.", "look": "24 → Hampstead Heath", "time": "45–60 דק׳ ביום שביתה"},
-      {"mode": "taxi", "text": "חלופה: מונית. לא לסמוך על ה־Underground בזמן שביתה."}
-    ]}
+ "version": "2026-12-09-1",
+ "updated": "2026-12-09T07:20:00Z",
+ "updatedNote": "לו״ז מעודכן מ־9.12: מוזיאון הטבע הוזמן ל־10:15",
+ "hotel": {
+  "name": "STAY Camden",
+  "address": "1 Water Lane, Camden, London",
+  "q": "STAY Camden, 1 Water Lane, London NW1"
+ },
+ "days": [
+  {
+   "date": "2026-12-10",
+   "label": "יום הגעה",
+   "emoji": "✈️",
+   "summary": "נוחתים, משאירים מזוודות, מצטיידים בבגדים חמים.",
+   "events": [
+    {
+     "id": "d1-flight",
+     "time": "10:05",
+     "title": "נחיתה בהית׳רו — טיסת BA405 מתל אביב",
+     "status": "booked",
+     "notes": "המראה 06:20 (נראה שזו שעת ישראל), נחיתה בהית׳רו 10:05 שעון לונדון."
+    },
+    {
+     "id": "d1-hotel",
+     "time": "12:00",
+     "end": "13:00",
+     "approx": true,
+     "title": "הגעה ל־STAY Camden והשארת מזוודות",
+     "status": "planned",
+     "notes": "הלינה הוזמנה ✅. צ׳ק־אין רשמי מ־15:00, לא להניח כניסה מוקדמת לחדר.",
+     "route": "heathrow-hotel",
+     "place": "STAY Camden, 1 Water Lane, London NW1"
+    },
+    {
+     "id": "d1-uniqlo",
+     "time": "13:30",
+     "end": "15:30",
+     "title": "UNIQLO Oxford Street — בגדים חמים / HEATTECH",
+     "status": "planned",
+     "notes": "קנייה מוקדמת כדי להצטייד לחורף.",
+     "route": "hotel-uniqlo",
+     "place": "UNIQLO 311 Oxford Street London"
+    },
+    {
+     "id": "d1-tasks",
+     "timeText": "אחר הצהריים",
+     "title": "Oyster לבנות וקניות בסופר ליד המלון",
+     "status": "task",
+     "notes": "ילדים עד 10 נוסעים בחינם עם מבוגר משלם. ילדים 11–15: Young Visitor Discount על Oyster לפי תנאי TfL. למבוגרים Contactless נפרד לכל אחד. בסופר: מים, מצרכים לארוחות בוקר ונשנושים.",
+     "link": "https://tfl.gov.uk/travel-information/visiting-london/visitor-oyster-card"
+    },
+    {
+     "id": "d1-evening",
+     "timeText": "ערב",
+     "title": "אורות Regent Street או Camden Market",
+     "status": "optional",
+     "notes": "רק אם נשאר כוח אחרי הטיסה."
+    }
+   ]
   },
-  "tasks": [
-    {"id": "t-nhm", "text": "לשריין 5 כרטיסים חינמיים למוזיאון הטבע, 16.12 בשעה 10:00", "priority": "high", "link": "https://www.nhm.ac.uk/visit.html"},
-    {"id": "t-eye", "text": "להזמין 5 כרטיסים ל־London Eye, 17.12, שעה מועדפת 12:00", "priority": "high", "link": "https://www.londoneye.com/tickets-and-prices/"},
-    {"id": "t-sim", "text": "לסגור חבילת גלישה לחמישה (להשוות Partner ו־eSIMo, לבדוק שהמבצעים בתוקף)", "priority": "high"},
-    {"id": "t-train", "text": "לוודא רכבות מהירות Euston → Watford Junction ושאטל לאולפנים ב־14.12", "priority": "high", "link": "https://www.nationalrail.co.uk/"},
-    {"id": "t-offline", "text": "לשמור את כל הכרטיסים וה־PDFs אופליין בטלפונים של המבוגרים", "priority": "high"},
-    {"id": "t-taxi", "text": "לבדוק אם המונית להית׳רו ב־18.12 הוזמנה", "priority": "high"},
-    {"id": "t-oyster", "text": "10.12: Oyster לבנות (Young Visitor Discount לגדולות, הקטנה חינם עם מבוגר)", "priority": "trip", "link": "https://tfl.gov.uk/travel-information/visiting-london/visitor-oyster-card"},
-    {"id": "t-super", "text": "10.12: קניות בסופר ליד המלון", "priority": "trip"},
-    {"id": "t-strike", "text": "ערב 16.12 ובוקר 17–18.12: לבדוק מצב השביתה ואוטובוס 24", "priority": "trip", "link": "https://tfl.gov.uk/status-updates/strikes"},
-    {"id": "t-dec1", "text": "להחליט על Carnaby ו־Covent Garden ב־11.12 לפי הכוחות", "priority": "decide"},
-    {"id": "t-dec2", "text": "16.12 אחרי Sky Garden: Tower Bridge או Puttshack Bank", "priority": "decide", "link": "https://www.puttshack.com/uk/locations/bank/"},
-    {"id": "t-dec3", "text": "החלקה על הקרח ב־Somerset House? רק ביום לא עמוס", "priority": "decide", "link": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house"},
-    {"id": "t-dec4", "text": "חילופי משמר באופן ספונטני, אם מתאים", "priority": "decide", "link": "https://www.householddivision.org.uk/changing-the-guard-calendar"}
-  ],
-  "links": [
-    {"name": "TfL — מצב קווים ושביתות", "url": "https://tfl.gov.uk/status-updates/strikes"},
-    {"name": "National Rail", "url": "https://www.nationalrail.co.uk/"},
-    {"name": "הארי פוטר — איך מגיעים", "url": "https://www.wbstudiotour.co.uk/plan-your-visit/getting-here/"},
-    {"name": "Winter Wonderland", "url": "https://hydeparkwinterwonderland.com/"},
-    {"name": "Sky Garden", "url": "https://skygarden.london/"},
-    {"name": "Madame Tussauds", "url": "https://www.madametussauds.com/london/"},
-    {"name": "Absurd City / Wake The Tiger", "url": "https://london.wakethetiger.com/"},
-    {"name": "מוזיאון הטבע", "url": "https://www.nhm.ac.uk/visit.html"},
-    {"name": "London Eye", "url": "https://www.londoneye.com/"}
-  ]
+  {
+   "date": "2026-12-11",
+   "label": "שעווה, אורות ושווקים",
+   "emoji": "🎄",
+   "summary": "מדאם טוסו בבוקר, אחר כך מסלול גמיש ברגל במרכז העיר.",
+   "events": [
+    {
+     "id": "d2-tussauds",
+     "time": "11:00",
+     "end": "13:00",
+     "endApprox": true,
+     "title": "Madame Tussauds London",
+     "status": "booked",
+     "notes": "כניסה ל־5 בשעה 11:00 (מאושרת). הסיום ב־13:00 הוא הערכה. Marylebone Road.",
+     "route": "hotel-tussauds",
+     "place": "Madame Tussauds London, Marylebone Road",
+     "ticket": true
+    },
+    {
+     "id": "d2-lunch",
+     "time": "13:30",
+     "end": "14:15",
+     "title": "ארוחת צהריים באזור Carnaby / Kingly Court",
+     "status": "planned",
+     "notes": "Kingly Court הוא מתחם מסעדות עצמאיות, לא בהכרח פוד־קורט עם ישיבה משותפת. מ־Madame Tussauds: ברגל כ־25–30 דקות או תחבורה ציבורית.",
+     "place": "Kingly Court London",
+     "route": "tussauds-carnaby"
+    },
+    {
+     "id": "d2-carnaby",
+     "time": "14:15",
+     "end": "15:00",
+     "title": "Carnaby Street — חנויות ואורות כריסמס",
+     "status": "optional",
+     "notes": "לא דורש כרטיס.",
+     "place": "Carnaby Street London"
+    },
+    {
+     "id": "d2-outernet",
+     "time": "15:15",
+     "end": "15:45",
+     "title": "Outernet — מיצגי מסכי ענק",
+     "status": "optional",
+     "notes": "כניסה רגילה חינמית, אין צורך בשריון.",
+     "place": "Outernet London, Denmark Street",
+     "link": "https://www.outernet.com/"
+    },
+    {
+     "id": "d2-covent",
+     "time": "16:15",
+     "end": "17:15",
+     "title": "Covent Garden Market",
+     "status": "optional",
+     "notes": "אם נשאר כוח. כ־15–20 דקות הליכה מ־Outernet.",
+     "place": "Covent Garden Market London"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "label": "שורדיץ׳ המתוקה",
+   "emoji": "🍩",
+   "summary": "סיור אוכל ארוך של 4 שעות, ואז מנוחה.",
+   "events": [
+    {
+     "id": "d3-tour",
+     "time": "11:00",
+     "end": "15:00",
+     "title": "Shoreditch SweetArt עם London Lady",
+     "status": "booked",
+     "notes": "סיור רגלי ואוכל של כ־4 שעות. נקודת מפגש: Grind Old Street, 213 Old Street.",
+     "route": "hotel-oldstreet",
+     "place": "Grind Old Street, 213 Old Street, London",
+     "ticket": true
+    },
+    {
+     "id": "d3-brick",
+     "timeText": "אחרי 15:00",
+     "title": "Brick Lane / Spitalfields Market",
+     "status": "optional",
+     "notes": "לא להוסיף אטרקציה ארוכה. לתת לבנות לנוח.",
+     "place": "Old Spitalfields Market London"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "label": "Absurd City ומלך האריות",
+   "emoji": "🦁",
+   "summary": "יום צפוף: שני דברים מוזמנים. לשמור על הזמנים.",
+   "alert": "הכניסה ל־Absurd City מאושרת ל־10:00, אבל יוצאים ב־12:45 כדי להגיע למלך האריות (14:30) בזמן. אם מתעכבים, אוכלים בדרך במקום ארוחה מלאה.",
+   "events": [
+    {
+     "id": "d4-leave",
+     "time": "09:00",
+     "title": "יציאה מהמלון ל־Westfield London",
+     "status": "planned",
+     "notes": "שעה מוצעת. לבדוק מסלול ביום עצמו.",
+     "route": "hotel-westfield",
+     "place": "Westfield London, Ariel Way"
+    },
+    {
+     "id": "d4-absurd",
+     "time": "10:00",
+     "end": "12:45",
+     "title": "Absurd City — Wake The Tiger, Westfield London",
+     "status": "booked",
+     "notes": "הוזמן ל־10:00. יציאה ב־12:45 היא יעד כדי להספיק להצגה, לא חלק מהכרטיס.",
+     "place": "Westfield London, Ariel Way",
+     "link": "https://london.wakethetiger.com/",
+     "ticket": true
+    },
+    {
+     "id": "d4-transfer",
+     "time": "12:45",
+     "end": "13:35",
+     "approx": true,
+     "title": "מעבר ל־Lyceum Theatre",
+     "status": "planned",
+     "notes": "כ־35–50 דקות בפועל. לבדוק ביום הביקור.",
+     "route": "westfield-lyceum",
+     "place": "Lyceum Theatre, 21 Wellington Street, London"
+    },
+    {
+     "id": "d4-lunch",
+     "time": "13:35",
+     "end": "14:00",
+     "title": "ארוחת צהריים מהירה ליד התיאטרון",
+     "status": "planned",
+     "notes": "עדיף נשנוש או Takeaway. להיות בתיאטרון עד ~14:00."
+    },
+    {
+     "id": "d4-lionking",
+     "time": "14:30",
+     "title": "מלך האריות — Lyceum Theatre",
+     "status": "booked",
+     "notes": "חמישה מקומות. 21 Wellington Street. להגיע מוקדם.",
+     "place": "Lyceum Theatre, 21 Wellington Street, London",
+     "ticket": true
+    },
+    {
+     "id": "d4-chinatown",
+     "time": "17:30",
+     "approx": true,
+     "title": "Chinatown וארוחת ערב",
+     "status": "planned",
+     "notes": "כ־10 דקות הליכה מהתיאטרון. לא להוסיף Covent Garden היום.",
+     "route": "lyceum-chinatown",
+     "place": "Chinatown London"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "label": "הארי פוטר",
+   "emoji": "⚡",
+   "summary": "יציאה מוקדמת לאולפני וורנר ברדרס.",
+   "alert": "יוצאים ב־07:00. ברכבת מ־Euston לוקחים רכבת מהירה (London Northwestern), לא את ה־Overground.",
+   "events": [
+    {
+     "id": "d5-leave",
+     "time": "07:00",
+     "approx": true,
+     "title": "יציאה מהמלון להארי פוטר",
+     "status": "planned",
+     "notes": "Camden Town → Northern line ל־Euston → רכבת מהירה ל־Watford Junction → שאטל.",
+     "route": "hotel-wb"
+    },
+    {
+     "id": "d5-shuttle",
+     "title": "שאטל מ־Watford Junction לאולפנים",
+     "status": "planned",
+     "notes": "כלול בכרטיס. כ־15 דקות. השעות המדויקות של הרכבת והשאטל דורשות בדיקה (בעבר צוין שאטל ראשון סביב 08:15).",
+     "route": "hotel-wb",
+     "place": "Watford Junction station",
+     "timeText": "בוקר"
+    },
+    {
+     "id": "d5-wb",
+     "time": "09:00",
+     "title": "Warner Bros. Studio Tour — The Making of Harry Potter",
+     "status": "booked",
+     "notes": "חמישה כרטיסים, בלי הסעה בתשלום. להגיע לא יותר מ־20 דקות לפני (בערך 08:40). PDF באימייל.",
+     "place": "Warner Bros. Studio Tour London, Leavesden",
+     "link": "https://www.wbstudiotour.co.uk/plan-your-visit/getting-here/",
+     "ticket": true
+    },
+    {
+     "id": "d5-back",
+     "time": "14:00",
+     "end": "16:30",
+     "approx": true,
+     "title": "סיום ביקור וחזרה בקצב משפחתי",
+     "status": "planned",
+     "notes": "שאטל ל־Watford Junction → רכבת מהירה ל־Euston → Northern line ל־Camden.",
+     "route": "wb-hotel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "label": "Winter Wonderland",
+   "emoji": "🎡",
+   "summary": "בוקר רגוע, ערב בפארק השעשועים.",
+   "events": [
+    {
+     "id": "d6-rest",
+     "timeText": "בוקר–צהריים",
+     "title": "בוקר רגוע ומנוחה",
+     "status": "planned",
+     "notes": "לא להעמיס לפני פארק השעשועים."
+    },
+    {
+     "id": "d6-ww",
+     "time": "16:00",
+     "end": "17:00",
+     "title": "Winter Wonderland — חלון כניסה לחמישה",
+     "status": "booked",
+     "notes": "חלון הכניסה קבוע. אחרי שנכנסים אפשר להישאר לפי שעות הפעילות.",
+     "route": "hotel-ww",
+     "place": "Hyde Park Winter Wonderland",
+     "link": "https://hydeparkwinterwonderland.com/",
+     "ticket": true
+    },
+    {
+     "id": "d6-rides",
+     "timeText": "במהלך הערב",
+     "title": "Five Peaks ×3 + Aeronaut Fast Track ×1",
+     "status": "booked",
+     "notes": "המתקנים בחבילה: Aeronaut, Airborne, Blizzard, Munich Looping, The Hangover.",
+     "ticket": true
+    },
+    {
+     "id": "d6-slide",
+     "time": "18:00",
+     "end": "19:00",
+     "title": "Real Ice Slide — לכל החמישה",
+     "status": "booked",
+     "notes": "חמישה כרטיסים באותו חלון. ילדים עד 12 עם ליווי מבוגר.",
+     "ticket": true
+    },
+    {
+     "id": "d6-more",
+     "time": "19:00",
+     "end": "20:30",
+     "approx": true,
+     "title": "עוד מתקנים, אוכל ושיטוט",
+     "status": "planned",
+     "notes": "החלקה על הקרח לא הוזמנה."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "label": "דינוזאורים ו־Sky Garden",
+   "emoji": "🦕",
+   "summary": "שתי הזמנות מאושרות: מוזיאון הטבע בבוקר, Sky Garden אחר הצהריים.",
+   "events": [
+    {
+     "id": "d7-leave",
+     "time": "09:00",
+     "approx": true,
+     "title": "יציאה מהמלון למוזיאון הטבע",
+     "status": "planned",
+     "notes": "נסיעה ל־South Kensington. הכניסה למוזיאון ב־10:15.",
+     "route": "hotel-nhm",
+     "place": "Natural History Museum, Cromwell Road, London"
+    },
+    {
+     "id": "d7-nhm",
+     "time": "10:15",
+     "end": "12:30",
+     "title": "Natural History Museum — דינוזאורים והלווייתן",
+     "status": "booked",
+     "notes": "כניסה מוזמנת ל־10:15 לחמישה. הסיום ב־12:30 משוער.",
+     "place": "Natural History Museum, Cromwell Road, London",
+     "link": "https://www.nhm.ac.uk/visit.html",
+     "ticket": true,
+     "endApprox": true
+    },
+    {
+     "id": "d7-lunch",
+     "time": "12:30",
+     "end": "14:45",
+     "title": "ארוחת צהריים ומעבר לסיטי",
+     "status": "planned",
+     "notes": "המוזיאון ו־Sky Garden רחוקים. להגיע לתצפית עד 14:45.",
+     "route": "nhm-sky",
+     "place": "Sky Garden, 20 Fenchurch Street, London"
+    },
+    {
+     "id": "d7-sky",
+     "time": "15:00",
+     "end": "16:00",
+     "title": "Sky Garden",
+     "status": "booked",
+     "notes": "חמישה כרטיסים. להגיע בערך ב־14:45. 20 Fenchurch Street.",
+     "place": "Sky Garden, 20 Fenchurch Street, London",
+     "ticket": true
+    },
+    {
+     "id": "d7-evening",
+     "timeText": "16:30 ואילך",
+     "title": "Tower Bridge מואר או Puttshack Bank",
+     "status": "optional",
+     "notes": "לבחור אחד מהשניים.",
+     "place": "Tower Bridge London",
+     "link": "https://www.puttshack.com/uk/locations/bank/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "label": "ביג בן ו־London Eye",
+   "emoji": "🎡",
+   "summary": "יום ליד התמזה, בלי רכבת תחתית.",
+   "alert": "שביתת Tube ב־17–18.12: רוב הקווים עשויים לפעול במתכונת מופחתת. נוסעים באוטובוס 24 והליכה, ומקצים מרווח.",
+   "events": [
+    {
+     "id": "d8-bus",
+     "time": "09:15",
+     "approx": true,
+     "title": "אוטובוס 24 ל־Westminster",
+     "status": "planned",
+     "notes": "שביתה: להשאיר 55–80 דקות כולל המתנה ועומס.",
+     "route": "hotel-westminster",
+     "place": "Parliament Square London"
+    },
+    {
+     "id": "d8-bigben",
+     "time": "10:30",
+     "end": "11:30",
+     "title": "Big Ben, הפרלמנט ו־Westminster Bridge",
+     "status": "planned",
+     "notes": "הליכה וצילומים, בלי כרטיס.",
+     "place": "Big Ben London"
+    },
+    {
+     "id": "d8-eye",
+     "time": "12:00",
+     "title": "London Eye — חמישה כרטיסים",
+     "status": "tobook",
+     "notes": "12:00 היא יעד לשריון, עוד לא הוזמן. 7–10 דקות הליכה מביג בן.",
+     "route": "westminster-eye",
+     "place": "London Eye",
+     "link": "https://www.londoneye.com/tickets-and-prices/"
+    },
+    {
+     "id": "d8-southbank",
+     "time": "13:00",
+     "end": "15:00",
+     "title": "South Bank, ארוחת צהריים וטיול לצד התמזה",
+     "status": "planned",
+     "notes": "הכול באותו אזור, בלי Tube.",
+     "place": "South Bank London"
+    },
+    {
+     "id": "d8-back",
+     "timeText": "אחר הצהריים",
+     "title": "חזרה ל־STAY Camden",
+     "status": "planned",
+     "notes": "אוטובוס 24 או מונית. לא לסמוך על ה־Underground בזמן שביתה.",
+     "route": "westminster-hotel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "label": "קמדן וטיסה הביתה",
+   "emoji": "🧳",
+   "summary": "בוקר קליל ליד המלון, מונית לשדה, טיסת ערב.",
+   "alert": "שביתת Tube: נשארים באזור המלון. לשדה נוסעים במונית, בלי תלות ב־Tube.",
+   "events": [
+    {
+     "id": "d9-camden",
+     "time": "10:00",
+     "end": "13:00",
+     "title": "Camden Market — קניות אחרונות וארוחה",
+     "status": "planned",
+     "notes": "יום קליל ליד המלון.",
+     "place": "Camden Market London"
+    },
+    {
+     "id": "d9-taxi",
+     "timeText": "אחר הצהריים",
+     "title": "איסוף מזוודות ומונית להית׳רו",
+     "status": "planned",
+     "notes": "מונית מוזמנת/מתוכננת להית׳רו, בלי Tube. לוודא שהמונית אכן הוזמנה.",
+     "place": "Heathrow Airport"
+    },
+    {
+     "id": "d9-flight",
+     "time": "20:30",
+     "title": "טיסת BA404 מהית׳רו לישראל",
+     "status": "booked",
+     "notes": "להשאיר מרווח הגעה מספיק לשדה.",
+     "ticket": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "label": "בבית",
+   "emoji": "🏠",
+   "summary": "נחיתה בנתב״ג.",
+   "events": [
+    {
+     "id": "d10-land",
+     "time": "03:25",
+     "title": "נחיתה בנתב״ג",
+     "status": "booked",
+     "notes": "שעון ישראל. אין פעילויות בלונדון ביום הזה.",
+     "tz": "IL"
+    }
+   ]
+  }
+ ],
+ "routes": {
+  "heathrow-hotel": {
+   "title": "הית׳רו → STAY Camden",
+   "from": "Heathrow Airport",
+   "to": "STAY Camden, 1 Water Lane, London NW1",
+   "verified": false,
+   "steps": [
+    {
+     "mode": "tube",
+     "text": "בהית׳רו עוקבים אחרי השילוט ל־Underground ועולים על ה־Piccadilly line לכיוון מרכז העיר (Cockfosters).",
+     "time": "כ־50 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "יורדים ב־King's Cross St. Pancras ועוברים ל־Northern line לכיוון צפון (High Barnet / Edgware).",
+     "look": "שלט Northern line, Northbound"
+    },
+    {
+     "mode": "tube",
+     "text": "יורדים ב־Camden Town (2 תחנות).",
+     "time": "כ־5 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים למלון ב־1 Water Lane.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "taxi",
+     "text": "חלופה עם מזוודות: מונית או Uber ישירות למלון. לבדוק מחיר לפני."
+    }
+   ]
+  },
+  "hotel-uniqlo": {
+   "title": "המלון → UNIQLO Oxford Street",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "UNIQLO 311 Oxford Street London",
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "הולכים ל־Camden Town station.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line דרומה, ענף Charing Cross (לכיוון Kennington / Battersea). יורדים ב־Tottenham Court Road.",
+     "look": "Southbound via Charing Cross",
+     "time": "כ־8 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "יוצאים ל־Oxford Street והולכים מערבה עד UNIQLO.",
+     "time": "כ־10 דק׳"
+    }
+   ]
+  },
+  "hotel-tussauds": {
+   "title": "המלון → Madame Tussauds",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Madame Tussauds London, Marylebone Road",
+   "steps": [
+    {
+     "mode": "info",
+     "text": "הכניסה ב־11:00. כדאי לצאת עד 10:15."
+    },
+    {
+     "mode": "walk",
+     "text": "אפשרות א׳: הליכה של כ־35 דקות דרך Regent's Park. נעים אם לא קר מדי.",
+     "time": "כ־35 דק׳"
+    },
+    {
+     "mode": "taxi",
+     "text": "אפשרות ב׳: מונית/Uber, כ־10–15 דקות בתנועה רגילה."
+    },
+    {
+     "mode": "bus",
+     "text": "אפשרות ג׳: לפתוח את המסלול ב־Google Maps ולבחור אוטובוס או Tube. התחנה הקרובה למוזיאון היא Baker Street."
+    }
+   ]
+  },
+  "tussauds-carnaby": {
+   "title": "Madame Tussauds → Carnaby Street",
+   "from": "Madame Tussauds London, Marylebone Road",
+   "to": "Carnaby Street London",
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "הולכים דרומה לאורך Baker Street, ממשיכים ל־Oxford Street ומשם ל־Regent Street ו־Carnaby.",
+     "time": "25–30 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "חלופה: Bakerloo line מ־Baker Street ל־Oxford Circus (2 תחנות) והליכה של 5 דקות.",
+     "look": "Bakerloo, Southbound"
+    }
+   ]
+  },
+  "hotel-oldstreet": {
+   "title": "המלון → Grind Old Street (נקודת מפגש)",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Grind Old Street, 213 Old Street, London",
+   "steps": [
+    {
+     "mode": "info",
+     "text": "המפגש ב־11:00. לצאת בערך ב־10:15."
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים ל־Camden Town station.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line דרומה, ענף Bank (לכיוון Morden via Bank). יורדים ב־Old Street.",
+     "look": "Southbound via Bank",
+     "time": "כ־12 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "יוצאים מהתחנה ל־Grind, 213 Old Street.",
+     "time": "2–3 דק׳"
+    }
+   ]
+  },
+  "hotel-westfield": {
+   "title": "המלון → Westfield London (Absurd City)",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Westfield London, Ariel Way",
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "הולכים ל־Camden Town station.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line דרומה, ענף Charing Cross. יורדים ב־Tottenham Court Road.",
+     "look": "Southbound via Charing Cross",
+     "time": "כ־8 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "עוברים ל־Central line מערבה (Westbound). יורדים ב־Shepherd's Bush או White City.",
+     "look": "Central line, Westbound",
+     "time": "כ־15 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים ל־Westfield ומחפשים את Wake The Tiger / Absurd City.",
+     "time": "5–10 דק׳"
+    }
+   ]
+  },
+  "westfield-lyceum": {
+   "title": "Absurd City → Lyceum Theatre",
+   "from": "Westfield London, Ariel Way",
+   "to": "Lyceum Theatre, 21 Wellington Street, London",
+   "steps": [
+    {
+     "mode": "info",
+     "text": "יוצאים מ־Absurd City עד 12:45. ההצגה ב־14:30 וזה זמן קשיח."
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים לתחנת White City.",
+     "time": "כ־5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Central line מזרחה (Eastbound). יורדים ב־Holborn.",
+     "look": "Central line, Eastbound",
+     "time": "כ־20 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים דרומה דרך Kingsway / Drury Lane ל־21 Wellington Street.",
+     "time": "כ־10 דק׳"
+    },
+    {
+     "mode": "info",
+     "text": "סה״כ 35–50 דקות בפועל. לבדוק ביום עצמו."
+    }
+   ]
+  },
+  "lyceum-chinatown": {
+   "title": "Lyceum → Chinatown",
+   "from": "Lyceum Theatre, 21 Wellington Street, London",
+   "to": "Chinatown London",
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "הולכים מערבה דרך Covent Garden ל־Gerrard Street.",
+     "time": "כ־10–12 דק׳"
+    }
+   ]
+  },
+  "hotel-wb": {
+   "title": "המלון → אולפני הארי פוטר",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Warner Bros. Studio Tour London, Leavesden",
+   "verified": true,
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "יוצאים בערך ב־07:00 והולכים ל־Camden Town Underground.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line ל־London Euston.",
+     "time": "כמה דקות"
+    },
+    {
+     "mode": "train",
+     "text": "ב־Euston מחפשים רכבת מהירה של London Northwestern Railway ל־Watford Junction. לא להתבלבל עם London Overground (Lioness line) שעוצרת בהרבה תחנות ולוקחת 45–50 דקות.",
+     "look": "London Northwestern Railway → Watford Junction",
+     "time": "15–25 דק׳"
+    },
+    {
+     "mode": "shuttle",
+     "text": "ב־Watford Junction יוצאים לפי Way Out ומחפשים את השאטל הממותג Warner Bros. Studio Tour מחוץ לתחנה. לבדוק שילוט, מספר העמדה יכול להשתנות.",
+     "look": "שאטל Warner Bros. Studio Tour",
+     "time": "כ־15 דק׳"
+    },
+    {
+     "mode": "info",
+     "text": "השאטל כלול בכרטיסים. בעבר צוין שאטל ראשון סביב 08:15. לבדוק סמוך לביקור."
+    },
+    {
+     "mode": "info",
+     "text": "הכניסה ב־09:00. להגיע לאזור הכניסה סביב 08:40, לא יותר מ־20 דקות לפני."
+    },
+    {
+     "mode": "ticket",
+     "text": "להחזיק את PDF הכרטיסים בטלפון גם בלי אינטרנט. אין צורך להדפיס."
+    }
+   ]
+  },
+  "wb-hotel": {
+   "title": "אולפני הארי פוטר → המלון",
+   "from": "Warner Bros. Studio Tour London, Leavesden",
+   "to": "STAY Camden, 1 Water Lane, London NW1",
+   "steps": [
+    {
+     "mode": "shuttle",
+     "text": "שאטל Warner Bros. מהאולפנים ל־Watford Junction.",
+     "time": "כ־15 דק׳"
+    },
+    {
+     "mode": "train",
+     "text": "רכבת מהירה (London Northwestern Railway) ל־London Euston.",
+     "look": "London Euston, Fast",
+     "time": "15–25 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line צפונה ל־Camden Town.",
+     "look": "Northbound",
+     "time": "כמה דקות"
+    },
+    {
+     "mode": "walk",
+     "text": "הליכה למלון.",
+     "time": "5–10 דק׳"
+    }
+   ]
+  },
+  "hotel-ww": {
+   "title": "המלון → Winter Wonderland",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Hyde Park Winter Wonderland",
+   "steps": [
+    {
+     "mode": "info",
+     "text": "חלון הכניסה 16:00–17:00. לצאת בערך ב־15:15."
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים ל־Camden Town station.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line דרומה, ענף Charing Cross. יורדים ב־Leicester Square.",
+     "look": "Southbound via Charing Cross",
+     "time": "כ־10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Piccadilly line מערבה (Westbound). יורדים ב־Hyde Park Corner.",
+     "look": "Piccadilly, Westbound",
+     "time": "כ־6 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "נכנסים להייד פארק ועוקבים אחרי השילוט ל־Winter Wonderland.",
+     "time": "כ־5 דק׳"
+    }
+   ]
+  },
+  "hotel-nhm": {
+   "title": "המלון → מוזיאון הטבע",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Natural History Museum, Cromwell Road, London",
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "הולכים ל־Camden Town station.",
+     "time": "5–10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Northern line דרומה, ענף Charing Cross. יורדים ב־Leicester Square.",
+     "look": "Southbound via Charing Cross",
+     "time": "כ־10 דק׳"
+    },
+    {
+     "mode": "tube",
+     "text": "Piccadilly line מערבה. יורדים ב־South Kensington.",
+     "look": "Piccadilly, Westbound",
+     "time": "כ־10 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "מנהרת ההולכי רגל מהתחנה מובילה ישר למוזיאון (שלט Museums).",
+     "look": "Museums subway",
+     "time": "כ־5 דק׳"
+    }
+   ]
+  },
+  "nhm-sky": {
+   "title": "מוזיאון הטבע → Sky Garden",
+   "from": "Natural History Museum, Cromwell Road, London",
+   "to": "Sky Garden, 20 Fenchurch Street, London",
+   "steps": [
+    {
+     "mode": "info",
+     "text": "Sky Garden ב־15:00. להגיע בערך ב־14:45."
+    },
+    {
+     "mode": "tube",
+     "text": "מ־South Kensington לוקחים District line מזרחה (Eastbound). יורדים ב־Monument.",
+     "look": "District line, Eastbound",
+     "time": "כ־20 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים ל־20 Fenchurch Street (הבניין שנקרא Walkie-Talkie).",
+     "time": "כ־5 דק׳"
+    }
+   ]
+  },
+  "hotel-westminster": {
+   "title": "המלון → Westminster באוטובוס 24",
+   "from": "STAY Camden, 1 Water Lane, London NW1",
+   "to": "Parliament Square London",
+   "verified": true,
+   "steps": [
+    {
+     "mode": "info",
+     "text": "יוצאים סביב 09:15."
+    },
+    {
+     "mode": "walk",
+     "text": "הולכים לתחנת Hawley Road של אוטובוס 24, לכיוון Pimlico / Westminster. לבדוק סימון תחנה וכיוון.",
+     "look": "24 → Pimlico",
+     "time": "5–7 דק׳"
+    },
+    {
+     "mode": "bus",
+     "text": "יורדים ב־Westminster Station / Parliament Square. בדרך כלל 30–35 דקות, ביום שביתה 45–60 דקות.",
+     "time": "30–60 דק׳"
+    },
+    {
+     "mode": "walk",
+     "text": "Big Ben והפרלמנט ממש ליד התחנה."
+    }
+   ]
+  },
+  "westminster-eye": {
+   "title": "Big Ben → London Eye",
+   "from": "Big Ben London",
+   "to": "London Eye",
+   "steps": [
+    {
+     "mode": "walk",
+     "text": "חוצים את Westminster Bridge ברגל ופונים שמאלה לאורך הנהר.",
+     "time": "7–10 דק׳"
+    }
+   ]
+  },
+  "westminster-hotel": {
+   "title": "South Bank → המלון",
+   "from": "London Eye",
+   "to": "STAY Camden, 1 Water Lane, London NW1",
+   "steps": [
+    {
+     "mode": "bus",
+     "text": "חוזרים ל־Westminster ועולים על אוטובוס 24 לכיוון Hampstead Heath. יורדים בקמדן.",
+     "look": "24 → Hampstead Heath",
+     "time": "45–60 דק׳ ביום שביתה"
+    },
+    {
+     "mode": "taxi",
+     "text": "חלופה: מונית. לא לסמוך על ה־Underground בזמן שביתה."
+    }
+   ]
+  }
+ },
+ "tasks": [
+  {
+   "id": "t-eye",
+   "text": "להזמין 5 כרטיסים ל־London Eye, 17.12, שעה מועדפת 12:00",
+   "priority": "high",
+   "link": "https://www.londoneye.com/tickets-and-prices/"
+  },
+  {
+   "id": "t-sim",
+   "text": "לסגור חבילת גלישה לחמישה (להשוות Partner ו־eSIMo, לבדוק שהמבצעים בתוקף)",
+   "priority": "high"
+  },
+  {
+   "id": "t-train",
+   "text": "לוודא רכבות מהירות Euston → Watford Junction ושאטל לאולפנים ב־14.12",
+   "priority": "high",
+   "link": "https://www.nationalrail.co.uk/"
+  },
+  {
+   "id": "t-oyster",
+   "text": "10.12: Oyster לבנות (Young Visitor Discount לגדולות, הקטנה חינם עם מבוגר)",
+   "priority": "trip",
+   "link": "https://tfl.gov.uk/travel-information/visiting-london/visitor-oyster-card"
+  },
+  {
+   "id": "t-super",
+   "text": "10.12: סופר ליד המלון — מים, מצרכים לארוחות בוקר ונשנושים",
+   "priority": "trip"
+  },
+  {
+   "id": "t-strike",
+   "text": "16.12 בערב: לבדוק עדכון TfL לקראת השביתה ב־17–18.12, במיוחד קו 24 והמסלול ל־Westminster",
+   "priority": "trip",
+   "link": "https://tfl.gov.uk/status-updates/strikes"
+  },
+  {
+   "id": "t-dec1",
+   "text": "להחליט אם מוסיפים Carnaby ו־Covent Garden ב־11.12 (אפשר לוותר אם עייפים)",
+   "priority": "decide"
+  },
+  {
+   "id": "t-dec2",
+   "text": "16.12 אחרי Sky Garden: Tower Bridge או Puttshack Bank",
+   "priority": "decide",
+   "link": "https://www.puttshack.com/uk/locations/bank/"
+  },
+  {
+   "id": "t-dec3",
+   "text": "החלקה על הקרח ב־Somerset House: טרם נבחר מועד. אם הולכים, לבדוק כרטיסים ולהביא כפפות",
+   "priority": "decide",
+   "link": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house"
+  },
+  {
+   "id": "t-dec4",
+   "text": "חילופי משמר: אופציונלי וספונטני, לבדוק טקסים ומזג אוויר סמוך לביקור",
+   "priority": "decide",
+   "link": "https://www.householddivision.org.uk/changing-the-guard-calendar"
+  }
+ ],
+ "links": [
+  {
+   "name": "TfL — מצב קווים ושביתות",
+   "url": "https://tfl.gov.uk/status-updates/strikes"
+  },
+  {
+   "name": "National Rail",
+   "url": "https://www.nationalrail.co.uk/"
+  },
+  {
+   "name": "הארי פוטר — איך מגיעים",
+   "url": "https://www.wbstudiotour.co.uk/plan-your-visit/getting-here/"
+  },
+  {
+   "name": "Winter Wonderland",
+   "url": "https://hydeparkwinterwonderland.com/"
+  },
+  {
+   "name": "Sky Garden",
+   "url": "https://skygarden.london/"
+  },
+  {
+   "name": "Madame Tussauds",
+   "url": "https://www.madametussauds.com/london/"
+  },
+  {
+   "name": "Absurd City / Wake The Tiger",
+   "url": "https://london.wakethetiger.com/"
+  },
+  {
+   "name": "מוזיאון הטבע",
+   "url": "https://www.nhm.ac.uk/visit.html"
+  },
+  {
+   "name": "London Eye",
+   "url": "https://www.londoneye.com/"
+  }
+ ]
 }
