@@ -1,7 +1,7 @@
 {
- "version": "2026-12-09-1",
- "updated": "2026-12-09T07:20:00Z",
- "updatedNote": "לו״ז מעודכן מ־9.12: מוזיאון הטבע הוזמן ל־10:15",
+ "version": "2026-12-10-1",
+ "updated": "2026-12-10T02:20:00Z",
+ "updatedNote": "נוספה ארוחת ערב ב־Inamo ב־11.12 (17:45)",
  "hotel": {
   "name": "STAY Camden",
   "address": "1 Water Lane, Camden, London",
@@ -114,6 +114,16 @@
      "status": "optional",
      "notes": "אם נשאר כוח. כ־15–20 דקות הליכה מ־Outernet.",
      "place": "Covent Garden Market London"
+    },
+    {
+     "id": "d2-inamo",
+     "time": "17:45",
+     "end": "19:30",
+     "title": "ארוחת ערב ב־Inamo Covent Garden",
+     "status": "booked",
+     "notes": "שולחן ל־5 (מאושר). 11–14 Hanover Place, כ־5 דקות הליכה מ־Covent Garden Market. השולחן נשמר 15 דקות בלבד, ואם מאחרים להתקשר למסעדה. בחשבון יתווספו 15% שירות ודמי טכנולוגיה לכל סועד. עוגה מבחוץ בתוספת £15. לשינויים: להשיב למייל האישור.",
+     "place": "Inamo Covent Garden, 11-14 Hanover Place, London WC2E 9JP",
+     "ticket": true
     }
    ]
   },

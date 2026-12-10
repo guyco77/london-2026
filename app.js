@@ -415,7 +415,36 @@ function staleCheck() {
   }
 }
 
+/* ---------- pull to refresh ---------- */
+function setupPull() {
+  const ind = document.createElement('div');
+  ind.style.cssText = 'position:fixed;top:calc(env(safe-area-inset-top) + 64px);left:50%;transform:translate(-50%,-60px);background:#14213d;color:#fff;padding:6px 14px;border-radius:20px;font-size:14px;z-index:50;opacity:0;transition:opacity .15s;pointer-events:none';
+  document.body.appendChild(ind);
+  let y0 = null, dy = 0, busy = false;
+  const show = (txt, off) => { ind.textContent = txt; ind.style.opacity = 1; ind.style.transform = `translate(-50%,${off}px)`; };
+  const hide = () => { ind.style.opacity = 0; ind.style.transform = 'translate(-50%,-60px)'; };
+  addEventListener('touchstart', e => { y0 = (!busy && DATA && scrollY <= 0 && $('#sheet').hidden) ? e.touches[0].clientY : null; dy = 0; }, {passive: true});
+  addEventListener('touchmove', e => { if (y0 === null) return; dy = e.touches[0].clientY - y0; if (dy > 10) show(dy > 80 ? '↻ שחררו לרענון' : '↓ משכו לרענון', Math.min(dy / 2, 50) - 40); }, {passive: true});
+  addEventListener('touchend', async () => {
+    if (y0 === null) return; y0 = null;
+    if (dy <= 80) return hide();
+    busy = true; show('⏳ מרענן…', 10);
+    const old = DATA.version;
+    try {
+      const r = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+      if (!r.ok) throw new Error(r.status);
+      DATA = await r.json(); store.set('data', DATA); store.set('dataFetched', Date.now());
+      show(DATA.version !== old ? '✅ הלו״ז עודכן' : '✅ הלו״ז מעודכן', 10);
+    } catch { show('⚠️ אין חיבור, מוצג הלו״ז השמור', 10); }
+    store.set('wx', null); store.set('tfl', null);
+    render(); refreshLive();
+    navigator.serviceWorker?.getRegistration().then(r => r?.update()).catch(() => {});
+    setTimeout(() => { hide(); busy = false; }, 1400);
+  });
+}
+
 (async function init() {
+  setupPull();
   netState();
   WXC = store.get('wx', null); TFLC = store.get('tfl', null);
   await loadData();
